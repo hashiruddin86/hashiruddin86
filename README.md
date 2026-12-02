@@ -13,6 +13,15 @@
 
 ## 👨‍💻 About Me
 
+<table>
+<tr>
+<td width="28%" align="center">
+
+<img src="https://github.com/hashiruddin86.png" width="190" style="border-radius:50%;" alt="Hashir Uddin GitHub Profile Picture" />
+
+</td>
+<td width="72%">
+
 Hi! I'm **Hashir Uddin**, a Frontend Developer from Karachi, Pakistan.
 
 I enjoy creating modern, clean and responsive web interfaces with a focus on design and user experience.
@@ -20,8 +29,12 @@ I enjoy creating modern, clean and responsive web interfaces with a focus on des
 - 💻 Passionate about Frontend Development
 - 🎨 Interested in UI Design and Web Design
 - 🌱 Continuously improving my development skills
-- 🚀 Exploring new ideas and building creative projects
+- 🚀 Exploring creative ideas and building projects
 - 🎯 Focused on clean and responsive designs
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -51,17 +64,17 @@ A frontend recreation of the OLX marketplace.
 
 <div align="center">
 
-<a href="https://github.com/hashiruddin86/OLX-2">
+<a href="https://github.com/hashiruddin86/OLX-2" target="_blank" rel="noopener noreferrer">
 <img src="https://image.thum.io/get/width/1200/crop/650/noanimate/https://hashiruddin86.github.io/OLX-2/" width="100%" alt="OLX Website Preview" />
 </a>
 
 <br/>
 
-<a href="https://github.com/hashiruddin86/OLX-2">
+<a href="https://github.com/hashiruddin86/OLX-2" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/GitHub-View_Source-181717?style=for-the-badge&logo=github" />
 </a>
 
-<a href="https://hashiruddin86.github.io/OLX-2/">
+<a href="https://hashiruddin86.github.io/OLX-2/" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/Live-Demo-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
@@ -73,17 +86,17 @@ A frontend recreation inspired by the Saylani website.
 
 <div align="center">
 
-<a href="https://github.com/hashiruddin86/Saylani.com">
+<a href="https://github.com/hashiruddin86/Saylani.com" target="_blank" rel="noopener noreferrer">
 <img src="https://image.thum.io/get/width/1200/crop/650/noanimate/https://hashiruddin86.github.io/Saylani.com/" width="100%" alt="Saylani Website Preview" />
 </a>
 
 <br/>
 
-<a href="https://github.com/hashiruddin86/Saylani.com">
+<a href="https://github.com/hashiruddin86/Saylani.com" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/GitHub-View_Source-181717?style=for-the-badge&logo=github" />
 </a>
 
-<a href="https://hashiruddin86.github.io/Saylani.com/">
+<a href="https://hashiruddin86.github.io/Saylani.com/" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/Live-Demo-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
@@ -95,10 +108,8 @@ Another OLX frontend project.
 
 <div align="center">
 
-<a href="https://github.com/hashiruddin86/OLX-1">
-
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
-
+<a href="https://github.com/hashiruddin86/OLX-1" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github" />
 </a>
 
 </div>
@@ -137,15 +148,15 @@ Another OLX frontend project.
 
 <div align="center">
 
-<a href="https://github.com/hashiruddin86">
+<a href="https://github.com/hashiruddin86" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://www.linkedin.com/in/hashir-u-439a7644a/">
+<a href="https://www.linkedin.com/in/hashir-u-439a7644a/" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:hashiruddin86@gmail.com">
+<a href="mailto:hashiruddin86@gmail.com" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
