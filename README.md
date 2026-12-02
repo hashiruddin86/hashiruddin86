@@ -5,7 +5,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Frontend+Developer;Building+Modern+Web+Interfaces;HTML5+%7C+CSS3+%7C+JavaScript" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Frontend+Developer;HTML5+%7C+CSS3+%7C+JavaScript;Building+Creative+Web+Experiences" />
 
 </div>
 
@@ -16,18 +16,18 @@
   About Me
 </h2>
 
-I'm **Hashir Uddin**, a Frontend Developer from Karachi, Pakistan.
+Hi! I'm **Hashir Uddin**, a Frontend Developer from Karachi, Pakistan.
 
-I enjoy building modern, clean and responsive websites. I love turning creative ideas into web experiences and continuously improving my development skills.
+I enjoy creating modern, clean and responsive websites with a focus on design and user experience.
 
-- 💻 Frontend Developer
-- 🎨 Interested in UI Design
-- 🌱 Always learning and improving
-- 🚀 Building creative web projects
+- 💻 Passionate about Frontend Development
+- 🎨 Interested in UI Design and Web Design
+- 🌱 Continuously improving my development skills
+- 🚀 Learning by building real-world projects
 
 ---
 
-## Tech Stack
+## 🛠️ Skills & Technologies
 
 <div align="center">
 
@@ -45,55 +45,57 @@ I enjoy building modern, clean and responsive websites. I love turning creative 
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### 01 — OLX Website Clone
+### 01. Saylani Website Clone
 
-A frontend project inspired by the OLX Pakistan marketplace.
-
-<div align="center">
-
-<a href="https://hashiruddin86.github.io/OLX-2/" target="_blank" rel="noopener noreferrer">
-  <img src="https://image.thum.io/get/width/1200/crop/700/noanimate/https://hashiruddin86.github.io/OLX-2/" width="100%" alt="OLX-2 Live Website Screenshot" />
-</a>
-
-<br/>
-
-<a href="https://github.com/hashiruddin86/OLX-2" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://hashiruddin86.github.io/OLX-2/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-</div>
-
-### 02 — Saylani Website Clone
-
-A frontend recreation of the Saylani IT Training website.
+A responsive frontend recreation of the Saylani IT Training website.
 
 <div align="center">
-
-<a href="https://hashiruddin86.github.io/Saylani.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://image.thum.io/get/width/1200/crop/700/noanimate/https://hashiruddin86.github.io/Saylani.com/" width="100%" alt="Saylani Live Website Screenshot" />
-</a>
-
-<br/>
 
 <a href="https://github.com/hashiruddin86/Saylani.com" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://image.thum.io/get/width/1400/crop/900/wait/5/noanimate/https://hashiruddin86.github.io/Saylani.com/?v=20261202" width="100%" alt="Latest Saylani Website Screenshot" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/hashiruddin86/Saylani.com" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/GitHub-View_Source-181717?style=for-the-badge&logo=github" />
 </a>
 
 <a href="https://hashiruddin86.github.io/Saylani.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Live-Demo-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-## GitHub Statistics
+### 02. OLX Website Clone
+
+A frontend recreation of the OLX online marketplace.
+
+<div align="center">
+
+<a href="https://github.com/hashiruddin86/OLX-2" target="_blank" rel="noopener noreferrer">
+<img src="https://image.thum.io/get/width/1400/crop/900/wait/5/noanimate/https://hashiruddin86.github.io/OLX-2/" width="100%" alt="OLX Website Screenshot" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/hashiruddin86/OLX-2" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/GitHub-View_Source-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://hashiruddin86.github.io/OLX-2/" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/Live-Demo-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -109,23 +111,39 @@ A frontend recreation of the Saylani IT Training website.
 
 ---
 
-## Let's Connect
+## 💭 My Philosophy
+
+<div align="center">
+
+### "Great things are built one line of code at a time."
+
+*Dream Big. Keep Learning. Keep Building.*
+
+</div>
+
+---
+
+## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/hashiruddin86" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/hashir-u-439a7644a/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:hashiruddin86@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:hashiruddin86@gmail.com" target="_blank" rel="noopener noreferrer">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<br/><br/>
+</div>
+
+<br/>
+
+<div align="center">
 
 **Thanks for visiting my profile!**
 
