@@ -76,17 +76,17 @@ A frontend recreation inspired by the Saylani website.
 
 <div align="center">
 
-<a href="https://github.com/hashiruddin86/Saylani.com" target="_blank" rel="noopener noreferrer">
+<a href="https://hashiruddin86.github.io/Saylani-Website/" target="_blank" rel="noopener noreferrer">
 <img src="https://image.thum.io/get/width/1200/crop/650/noanimate/https://hashiruddin86.github.io/Saylani.com/" width="100%" alt="Saylani Website Preview" />
 </a>
 
 <br/>
 
-<a href="https://github.com/hashiruddin86/Saylani.com" target="_blank" rel="noopener noreferrer">
+<a href="https://hashiruddin86.github.io/Saylani-Website/" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/GitHub-View_Source-181717?style=for-the-badge&logo=github" />
 </a>
 
-<a href="https://hashiruddin86.github.io/Saylani.com/" target="_blank" rel="noopener noreferrer">
+<a href="https://hashiruddin86.github.io/Saylani-Website/" target="_blank" rel="noopener noreferrer">
 <img src="https://img.shields.io/badge/Live-Demo-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
