@@ -11,16 +11,10 @@
 
 ---
 
-## 👨‍💻 About Me
-
-<table>
-<tr>
-<td width="28%" align="center">
-
-<img src="https://github.com/hashiruddin86.png" width="190" style="border-radius:50%;" alt="Hashir Uddin GitHub Profile Picture" />
-
-</td>
-<td width="72%">
+<h2>
+  <img src="https://github.com/hashiruddin86.png" width="35" height="35" style="border-radius:50%; vertical-align:middle;" />
+  About Me
+</h2>
 
 Hi! I'm **Hashir Uddin**, a Frontend Developer from Karachi, Pakistan.
 
@@ -31,10 +25,6 @@ I enjoy creating modern, clean and responsive web interfaces with a focus on des
 - 🌱 Continuously improving my development skills
 - 🚀 Exploring creative ideas and building projects
 - 🎯 Focused on clean and responsive designs
-
-</td>
-</tr>
-</table>
 
 ---
 
